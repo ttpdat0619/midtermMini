@@ -1,0 +1,7 @@
+body { margin: 0; font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f7fafc; color: #2d3748; -webkit-font-smoothing: antialiased;}
+.app { display: flex; flex-direction: column; min-height: 100vh; }
+
+.app-main { flex: 1; padding-bottom: 60px; }
+
+.app-footer { background: #2d3748; color: #a0aec0; text-align: center; padding: 20px; font-size: 0.9rem; margin-top: auto; }
+.app-footer p { margin: 0; }
